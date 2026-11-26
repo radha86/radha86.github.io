@@ -1,0 +1,458 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Radha Sangshetty — Software Engineer in Bengaluru working across backend development, AI/ML and enterprise technology. Ask this portfolio a question.">
+  <meta name="theme-color" content="#fdf7fb">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://radha86.github.io/">
+  <meta property="og:title" content="Radha Sangshetty — Software Engineer">
+  <meta property="og:description" content="Backend development, AI/ML and enterprise technology. Ask this portfolio a question.">
+  <meta property="og:image" content="https://radha86.github.io/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <title>Radha Sangshetty — Software Engineer</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <script>
+    // Apply a saved theme before first paint to avoid a flash.
+    try {
+      var savedTheme = localStorage.getItem('theme');
+      if (savedTheme === 'light' || savedTheme === 'dark') document.documentElement.dataset.theme = savedTheme;
+    } catch (e) {}
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Nunito:wght@400;600;700;800&display=swap">
+  <link rel="stylesheet" href="style.css?v=5">
+  <script src="app.js?v=5" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="progress-bar" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <a class="brand" href="#ask" aria-label="Radha Sangshetty — back to the start">
+      <span class="brand-mark" aria-hidden="true">RS</span>
+      <span class="brand-text">Radha Sangshetty<small>retrieval edition · 2026</small></span>
+    </a>
+    <button class="theme-toggle" type="button" aria-label="Switch colour theme">
+      <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg>
+      <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+    </button>
+  </header>
+
+  <!-- Chapter dock: the active chapter shows its name -->
+  <nav class="dock" aria-label="Chapters">
+    <a href="#ask"><b>00</b><span>Ask</span></a>
+    <a href="#model-card"><b>01</b><span>Model card</span></a>
+    <a href="#training-log"><b>02</b><span>Training log</span></a>
+    <a href="#experiments"><b>03</b><span>Experiments</span></a>
+    <a href="#playground"><b>04</b><span>Playground</span></a>
+    <a href="#skills"><b>05</b><span>Skills</span></a>
+    <a href="#paper"><b>06</b><span>Paper</span></a>
+    <a href="#contact"><b>07</b><span>Contact</span></a>
+  </nav>
+
+  <main id="main">
+    <!-- ================= 00 Ask ================= -->
+    <section class="chapter hero" id="ask">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="chip-label"><span class="dot" aria-hidden="true"></span>Software Engineer · Bengaluru, India</p>
+          <h1>Hi, I’m <span class="hl">Radha</span>.<br>I build backend services and AI systems.</h1>
+          <p class="hero-intro">My published paper and my internship at Cloud Fabrix were both about retrieval-augmented generation, so this portfolio works the same way. Ask it a question about me.</p>
+          <div class="hero-links">
+            <a class="btn btn-ink" href="#model-card">Read the model card <span aria-hidden="true">↓</span></a>
+            <a class="btn btn-line" href="https://www.linkedin.com/in/radha-sangshetty" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
+            <a class="btn btn-line" href="https://github.com/radha86" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+
+        <div class="console card" id="console">
+          <div class="console-top">
+            <span class="console-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+            <span class="console-title">ask-radha · rag demo</span>
+            <span class="console-state" data-state="idle">ready</span>
+          </div>
+
+          <div class="console-body">
+            <div class="buddy" aria-hidden="true" data-mood="happy">
+              <svg viewBox="0 0 120 110">
+                <path class="buddy-body" d="M60 8c30 0 52 18 52 48s-20 48-52 48S8 86 8 56 30 8 60 8Z"/>
+                <g class="brows"><path class="brow-l" d="M30 36l18 4"/><path class="brow-r" d="M90 36l-18 4"/></g>
+                <g class="eye"><circle cx="42" cy="54" r="11" class="eye-white"/><circle cx="42" cy="54" r="5.5" class="pupil"/></g>
+                <g class="eye"><circle cx="78" cy="54" r="11" class="eye-white"/><circle cx="78" cy="54" r="5.5" class="pupil"/></g>
+                <circle cx="27" cy="72" r="7" class="cheek"/><circle cx="93" cy="72" r="7" class="cheek"/>
+                <path class="mouth m-happy" d="M48 76q12 12 24 0"/>
+                <path class="mouth m-sad" d="M48 84q12-10 24 0"/>
+                <path class="mouth m-angry" d="M48 82h24"/>
+                <ellipse class="mouth m-surprised" cx="60" cy="80" rx="7" ry="9"/>
+                <path class="mouth m-thinking" d="M50 80q5-4 10 0t10 0"/>
+              </svg>
+              <span class="buddy-name">Vec</span>
+            </div>
+
+            <div class="chat" id="chat" aria-live="polite">
+              <p class="msg msg-bot">Hi! I’m Vec. I search Radha’s resume and answer from what I find. Pick a question or type your own.</p>
+            </div>
+          </div>
+
+          <ol class="pipeline" aria-label="What happens when you ask">
+            <li data-step="0">Read question</li>
+            <li data-step="1">Search <span class="chunk-count">0</span> resume chunks</li>
+            <li data-step="2">Pick top 3</li>
+            <li data-step="3">Answer</li>
+          </ol>
+
+          <div class="suggestions" role="group" aria-label="Suggested questions">
+            <button type="button" class="suggest" data-intent="now">What is she working on now?</button>
+            <button type="button" class="suggest" data-intent="ai">Show me her AI work</button>
+            <button type="button" class="suggest" data-intent="backend">Has she built backend systems?</button>
+            <button type="button" class="suggest" data-intent="study">Where did she study?</button>
+            <button type="button" class="suggest" data-intent="contact">How do I contact her?</button>
+          </div>
+
+          <form class="ask-form" id="ask-form" autocomplete="off">
+            <label class="sr-only" for="ask-input">Ask a question about Radha</label>
+            <input id="ask-input" name="q" type="text" maxlength="120" placeholder="e.g. Does she know Kafka?">
+            <button class="btn btn-ink ask-btn" type="submit">Ask <span aria-hidden="true">→</span></button>
+          </form>
+          <p class="console-note">A small keyword search over her resume, running in your browser. Answers are written from the resume, not generated by an AI model.</p>
+        </div>
+      </div>
+
+      <ul class="wrap fact-strip" aria-label="Highlights">
+        <li class="card fact" style="--tone: var(--butter)"><strong>9.20</strong><span>CGPA · B.E. (Honours) CSE</span></li>
+        <li class="card fact" style="--tone: var(--pink)"><strong>99%</strong><span>accuracy · diabetes prediction model</span></li>
+        <li class="card fact" style="--tone: var(--sky)"><strong>95%</strong><span>accuracy · fraud detection model</span></li>
+        <li class="card fact" style="--tone: var(--lilac)"><strong>1 paper</strong><span>published · IRJMETS, June 2025</span></li>
+      </ul>
+    </section>
+
+    <!-- ================= 01 Model card ================= -->
+    <section class="chapter" id="model-card">
+      <div class="wrap">
+        <header class="chapter-head reveal">
+          <p class="chapter-tag"><b>01</b>Model card</p>
+          <h2>Every good model ships with a card. Here’s mine.</h2>
+          <p class="chapter-intro">The same format people use to describe machine learning models on Hugging Face, filled in with my resume.</p>
+        </header>
+
+        <article class="card model-card reveal">
+          <div class="mc-head">
+            <span class="mc-avatar" aria-hidden="true">RS</span>
+            <div>
+              <p class="mc-path">radha-sangshetty / <b>software-engineer</b></p>
+              <ul class="mc-tags" aria-label="Tags">
+                <li class="t-pink">backend</li><li class="t-lilac">ai-ml</li><li class="t-mint">rag</li><li class="t-butter">enterprise</li><li class="t-sky">java</li><li class="t-sky">python</li>
+              </ul>
+            </div>
+            <a class="btn btn-ink mc-use" href="#contact">Use this model <span aria-hidden="true">→</span></a>
+          </div>
+
+          <div class="mc-grid">
+            <div class="mc-summary">
+              <h3>Summary</h3>
+              <p>Software engineer with experience in backend development, AI/ML and enterprise technology. Skilled in Python, Java, Spring Boot, SQL, REST APIs, databases and SAP.</p>
+              <p>Currently a Programmer Analyst Trainee at Cognizant, working on the Corbion (Purac) project with SAP. Before that, a software developer apprenticeship at Target and internships building RAG systems and machine learning models.</p>
+            </div>
+            <dl class="mc-table">
+              <div><dt>Location</dt><dd>Bengaluru, India</dd></div>
+              <div><dt>Current version</dt><dd>Programmer Analyst Trainee · Cognizant</dd></div>
+              <div><dt>Base</dt><dd>B.E. (Honours), Computer Science and Engineering · 9.20 CGPA</dd></div>
+              <div><dt>Fine-tuned on</dt><dd>Java · Spring Boot · Kafka at Target<br>RAG · LangChain at Cloud Fabrix<br>Machine learning at Rooman<br>SAP · SQL at Cognizant</dd></div>
+              <div><dt>Evaluation</dt><dd>99% accuracy, diabetes prediction<br>95% accuracy, fraud detection</dd></div>
+              <div><dt>Intended use</dt><dd>Backend and AI/ML engineering work</dd></div>
+            </dl>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ================= 02 Training log ================= -->
+    <section class="chapter tinted" id="training-log">
+      <div class="wrap">
+        <header class="chapter-head reveal">
+          <p class="chapter-tag"><b>02</b>Training log</p>
+          <h2>Four epochs so far, and still training.</h2>
+          <p class="chapter-intro">My experience, newest first. The bar fills as you scroll.</p>
+        </header>
+
+        <div class="train-bar reveal" aria-hidden="true">
+          <span class="train-label">training progress</span>
+          <span class="train-track"><i></i></span>
+          <span class="train-count">read <b>0</b>/4</span>
+        </div>
+
+        <ol class="epochs">
+          <li class="card epoch epoch-live reveal" style="--tone: var(--lilac)">
+            <p class="epoch-meta"><span class="epoch-num">epoch 1</span><span>Apr 2026 — Present</span><span>Bengaluru, India</span><span class="live"><i aria-hidden="true"></i>training now</span></p>
+            <h3>Programmer Analyst Trainee</h3>
+            <p class="epoch-company">Cognizant Technology</p>
+            <ul class="bullets">
+              <li>Completed training in Python, SQL and SAP, building practical skills in programming, database querying and enterprise application technologies.</li>
+              <li>Currently working on the Corbion (Purac) project, applying SAP skills to support enterprise business processes and project requirements.</li>
+            </ul>
+            <p class="learned">learned: <span>SAP</span><span>Python</span><span>SQL</span></p>
+          </li>
+          <li class="card epoch reveal" style="--tone: var(--pink)">
+            <p class="epoch-meta"><span class="epoch-num">epoch 2</span><span>Aug 2025 — Feb 2026</span><span>Bengaluru, India</span></p>
+            <h3>Software Developer Apprentice</h3>
+            <p class="epoch-company">Target Corporation</p>
+            <ul class="bullets">
+              <li>Worked on applications using Java, Spring Boot and Apache Kafka to support real-time data processing; implemented backend services, APIs and message-driven architectures.</li>
+              <li>Worked with Git and Jira for integration and project management within the Order Management Team (GOM-Core Commerce).</li>
+              <li>Collaborated with engineering teams using Agile methodologies and CI/CD practices.</li>
+            </ul>
+            <p class="learned">learned: <span>Java</span><span>Spring Boot</span><span>Apache Kafka</span><span>CI/CD</span></p>
+          </li>
+          <li class="card epoch reveal" style="--tone: var(--sky)">
+            <p class="epoch-meta"><span class="epoch-num">epoch 3</span><span>Nov 2024 — Jan 2025</span><span>Hyderabad, India</span></p>
+            <h3>SDE Intern</h3>
+            <p class="epoch-company">Cloud Fabrix (Fabrix.ai)</p>
+            <ul class="bullets">
+              <li>Developed a CPU-optimized RAG-based LLM bot to automate dashboard query responses, and integrated AI systems with APIs and databases to generate structured JSON UI configurations.</li>
+              <li>Fine-tuned retrieval pipelines to reduce hallucinations and improve response accuracy using Python, PyTorch, Hugging Face and LangChain.</li>
+            </ul>
+            <p class="learned">learned: <span>RAG</span><span>PyTorch</span><span>Hugging Face</span><span>LangChain</span></p>
+          </li>
+          <li class="card epoch reveal" style="--tone: var(--mint)">
+            <p class="epoch-meta"><span class="epoch-num">epoch 4</span><span>Sep 2024 — Mar 2025</span><span>Remote</span></p>
+            <h3>AI &amp; Machine Learning Engineer Intern</h3>
+            <p class="epoch-company">Rooman Technologies Pvt Ltd</p>
+            <ul class="bullets">
+              <li>Built an automated ensemble machine learning model for diabetes prediction using Python, achieving 99% accuracy.</li>
+              <li>Performed data preprocessing, feature engineering, model evaluation and deployment; gained hands-on experience through industry-grade AI projects in collaboration with IBM.</li>
+            </ul>
+            <p class="learned">learned: <span>Python</span><span>Machine learning</span><span>Model evaluation</span></p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ================= 03 Experiments ================= -->
+    <section class="chapter" id="experiments">
+      <div class="wrap">
+        <header class="chapter-head reveal">
+          <p class="chapter-tag"><b>03</b>Experiments</p>
+          <h2>Things I’ve built. Flip a card for the details.</h2>
+        </header>
+
+        <article class="card featured reveal">
+          <div class="featured-copy">
+            <p class="exp-id">exp-01 · AI &amp; ML · published research</p>
+            <h3>Medical RAG-Based Meditron LLM</h3>
+            <p>A Retrieval-Augmented Generation system using Meditron LLM for medical diagnostics and clinical decision support. It integrates vector search and knowledge retrieval with embedding models.</p>
+            <ul class="tags"><li>Python</li><li>LangChain</li><li>FastAPI</li><li>PostgreSQL</li><li>Embedding models</li></ul>
+          </div>
+          <div class="docs-to-answer" aria-hidden="true">
+            <div class="doc-stack"><i></i><i></i><i></i><i></i></div>
+            <div class="flow-arrow"></div>
+            <div class="vec-grid"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <div class="flow-arrow"></div>
+            <div class="answer-bubble">Meditron LLM</div>
+          </div>
+        </article>
+
+        <div class="flip-grid">
+          <button type="button" class="flip reveal" aria-pressed="false" style="--tone: var(--pink)">
+            <span class="flip-inner">
+              <span class="flip-face flip-front">
+                <span class="exp-id">exp-02 · backend &amp; web</span>
+                <span class="flip-title">Event Management System</span>
+                <span class="flip-hint">tap to flip ↻</span>
+              </span>
+              <span class="flip-face flip-back">
+                <span class="flip-text">A scalable event management system with Apache Kafka for real-time event processing and PostgreSQL for persistence, with CI/CD and JUnit testing.</span>
+                <span class="flip-stack">Java · Spring Boot · Kafka · TypeScript · PostgreSQL</span>
+              </span>
+            </span>
+          </button>
+          <button type="button" class="flip reveal" aria-pressed="false" style="--tone: var(--mint)">
+            <span class="flip-inner">
+              <span class="flip-face flip-front">
+                <span class="exp-id">exp-03 · AI &amp; ML</span>
+                <span class="flip-title">Image Recognition with Emotions</span>
+                <span class="flip-hint">tap to flip ↻</span>
+              </span>
+              <span class="flip-face flip-back">
+                <span class="flip-text">An AI-based system that detects human emotions from facial expressions, classifying happiness, sadness, anger and surprise. Try it with Vec in chapter 04.</span>
+                <span class="flip-stack">Deep learning · DeepFace · OpenCV</span>
+              </span>
+            </span>
+          </button>
+          <button type="button" class="flip reveal" aria-pressed="false" style="--tone: var(--butter)">
+            <span class="flip-inner">
+              <span class="flip-face flip-front">
+                <span class="exp-id">exp-04 · AI &amp; ML</span>
+                <span class="flip-title">Credit Card Fraud Detection</span>
+                <span class="flip-metric">95% accuracy</span>
+                <span class="flip-hint">tap to flip ↻</span>
+              </span>
+              <span class="flip-face flip-back">
+                <span class="flip-text">A machine learning model for fraud detection using data preprocessing, feature engineering and classification algorithms. It reached 95% accuracy in identifying fraudulent transactions.</span>
+                <span class="flip-stack">Machine learning · Feature engineering · Classification</span>
+              </span>
+            </span>
+          </button>
+          <button type="button" class="flip reveal" aria-pressed="false" style="--tone: var(--sky)">
+            <span class="flip-inner">
+              <span class="flip-face flip-front">
+                <span class="exp-id">exp-05 · backend &amp; web</span>
+                <span class="flip-title">Core Banking System</span>
+                <span class="flip-hint">tap to flip ↻</span>
+              </span>
+              <span class="flip-face flip-back">
+                <span class="flip-text">Centralizes account management, transaction processing and loan management, with emphasis on performance, secure data handling and regulatory compliance.</span>
+                <span class="flip-stack">HTML · CSS · JavaScript · MySQL</span>
+              </span>
+            </span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 04 Playground ================= -->
+    <section class="chapter tinted" id="playground">
+      <div class="wrap play-grid">
+        <header class="chapter-head reveal">
+          <p class="chapter-tag"><b>04</b>Playground</p>
+          <h2>How are you feeling today?</h2>
+          <p class="chapter-intro">My emotion recognition project classified four emotions from faces using DeepFace and OpenCV. Vec can’t read your face, but it can act them out. Pick one.</p>
+          <div class="moods" role="group" aria-label="Pick an emotion">
+            <button type="button" class="mood" data-mood="happy" aria-pressed="true"><span aria-hidden="true">😊</span>Happy</button>
+            <button type="button" class="mood" data-mood="sad" aria-pressed="false"><span aria-hidden="true">😢</span>Sad</button>
+            <button type="button" class="mood" data-mood="angry" aria-pressed="false"><span aria-hidden="true">😠</span>Angry</button>
+            <button type="button" class="mood" data-mood="surprised" aria-pressed="false"><span aria-hidden="true">😮</span>Surprised</button>
+          </div>
+          <p class="mood-readout" aria-live="polite">Detected: <b>happy</b></p>
+        </header>
+
+        <div class="stage card reveal" aria-hidden="true">
+          <div class="scan-frame"><i></i><i></i><i></i><i></i></div>
+          <div class="buddy buddy-big" data-mood="happy">
+            <svg viewBox="0 0 120 110">
+              <path class="buddy-body" d="M60 8c30 0 52 18 52 48s-20 48-52 48S8 86 8 56 30 8 60 8Z"/>
+              <g class="brows"><path class="brow-l" d="M30 36l18 4"/><path class="brow-r" d="M90 36l-18 4"/></g>
+              <g class="eye"><circle cx="42" cy="54" r="11" class="eye-white"/><circle cx="42" cy="54" r="5.5" class="pupil"/></g>
+              <g class="eye"><circle cx="78" cy="54" r="11" class="eye-white"/><circle cx="78" cy="54" r="5.5" class="pupil"/></g>
+              <circle cx="27" cy="72" r="7" class="cheek"/><circle cx="93" cy="72" r="7" class="cheek"/>
+              <path class="mouth m-happy" d="M48 76q12 12 24 0"/>
+              <path class="mouth m-sad" d="M48 84q12-10 24 0"/>
+              <path class="mouth m-angry" d="M48 82h24"/>
+              <ellipse class="mouth m-surprised" cx="60" cy="80" rx="7" ry="9"/>
+              <path class="mouth m-thinking" d="M50 80q5-4 10 0t10 0"/>
+            </svg>
+          </div>
+          <p class="scan-label">label: <b class="scan-mood">happy</b></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 05 Skills ================= -->
+    <section class="chapter" id="skills">
+      <div class="wrap">
+        <header class="chapter-head reveal">
+          <p class="chapter-tag"><b>05</b>Skills</p>
+          <h2>My skills, as an embedding space.</h2>
+          <p class="chapter-intro">Related skills sit close together, like vectors in a RAG index. Hover or tap one to see its neighbours.</p>
+        </header>
+
+        <div class="space card reveal">
+          <span class="axis axis-x" aria-hidden="true">dim 1 →</span>
+          <span class="axis axis-y" aria-hidden="true">dim 2 →</span>
+          <div class="cluster" style="--x: 6%; --y: 8%; --tone: var(--lilac)">
+            <h3>AI / ML</h3>
+            <ul><li tabindex="0">PyTorch</li><li tabindex="0">Hugging Face</li><li tabindex="0">LangChain</li><li tabindex="0">Azure AI</li><li tabindex="0">Machine Learning</li></ul>
+          </div>
+          <div class="cluster" style="--x: 38%; --y: 4%; --tone: var(--pink)">
+            <h3>Backend</h3>
+            <ul><li tabindex="0">Spring</li><li tabindex="0">Spring Boot</li><li tabindex="0">Hibernate</li><li tabindex="0">JPA</li><li tabindex="0">REST APIs</li></ul>
+          </div>
+          <div class="cluster" style="--x: 70%; --y: 10%; --tone: var(--butter)">
+            <h3>Languages</h3>
+            <ul><li tabindex="0">Python</li><li tabindex="0">Java</li></ul>
+          </div>
+          <div class="cluster" style="--x: 10%; --y: 54%; --tone: var(--mint)">
+            <h3>Database</h3>
+            <ul><li tabindex="0">SQL</li><li tabindex="0">MySQL</li><li tabindex="0">PostgreSQL</li><li tabindex="0">MongoDB</li></ul>
+          </div>
+          <div class="cluster" style="--x: 40%; --y: 50%; --tone: var(--sky)">
+            <h3>Enterprise &amp; tools</h3>
+            <ul><li tabindex="0">SAP</li><li tabindex="0">Git</li><li tabindex="0">GitHub</li><li tabindex="0">Gradle</li><li tabindex="0">Maven</li><li tabindex="0">Jira</li></ul>
+          </div>
+          <div class="cluster" style="--x: 74%; --y: 46%; --tone: var(--peach)">
+            <h3>Frontend</h3>
+            <ul><li tabindex="0">HTML</li><li tabindex="0">CSS</li><li tabindex="0">Node.js</li></ul>
+          </div>
+          <div class="cluster cluster-wide" style="--x: 28%; --y: 75%; --tone: var(--lilac)">
+            <h3>Core concepts</h3>
+            <ul><li tabindex="0">Object-Oriented Programming</li><li tabindex="0">Data Structures and Algorithms</li><li tabindex="0">Agile</li><li tabindex="0">CI/CD</li></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 06 Paper ================= -->
+    <section class="chapter tinted" id="paper">
+      <div class="wrap paper-grid">
+        <header class="chapter-head reveal">
+          <p class="chapter-tag"><b>06</b>Paper &amp; credentials</p>
+          <h2>Published, graduated, certified.</h2>
+        </header>
+
+        <article class="card journal reveal">
+          <p class="journal-top"><span>IRJMETS</span><span>June 2025</span></p>
+          <p class="journal-kind">Research paper</p>
+          <h3>Medical RAG Based on Meditron LLM</h3>
+          <p class="journal-venue">Published in the International Research Journal of Modernization in Engineering Technology and Science.</p>
+          <p class="journal-about">It covers the system from experiment 01: retrieval-augmented generation with Meditron LLM for medical diagnostics and clinical decision support.</p>
+          <span class="seal" aria-hidden="true">✦<b>published</b></span>
+        </article>
+
+        <article class="card degree reveal">
+          <p class="journal-kind">Education</p>
+          <h3>Bachelor of Engineering (Honours), Computer Science and Engineering</h3>
+          <p>Poojya Doddappa Appa College of Engineering, Kalaburagi, Karnataka</p>
+          <p class="degree-meta"><span>Dec 2021 — Jul 2025</span><span class="cgpa">9.20 CGPA</span></p>
+        </article>
+
+        <div class="certs reveal">
+          <p class="journal-kind">Certifications · hover or tap to fan out</p>
+          <ul class="cert-stack">
+            <li class="cert" style="--tone: var(--pink)"><strong>Azure AI Training</strong><span>Honeywell &amp; ICT Academy</span></li>
+            <li class="cert" style="--tone: var(--mint)"><strong>Data Analytics with Python</strong><span>NPTEL</span></li>
+            <li class="cert" style="--tone: var(--butter)"><strong>AI &amp; Data Science</strong><span>Infosys Springboard</span></li>
+            <li class="cert" style="--tone: var(--sky)"><strong>JavaScript</strong><span>Pearson</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 07 Contact ================= -->
+    <section class="chapter contact-chapter" id="contact">
+      <div class="wrap">
+        <div class="card contact reveal">
+          <p class="chapter-tag"><b>07</b>Contact</p>
+          <h2>Let’s talk.</h2>
+          <p class="chapter-intro">The best way to reach me is by email, LinkedIn or GitHub.</p>
+          <div class="terminal">
+            <p><span class="prompt">$</span> contact --radha</p>
+            <p class="term-row"><span class="term-key">email</span><a href="mailto:radhasangshetty67@gmail.com" class="term-val email-text">radhasangshetty67@gmail.com</a><button type="button" class="copy-email" data-email="radhasangshetty67@gmail.com">copy</button></p>
+            <p class="term-row"><span class="term-key">linkedin</span><a class="term-val" href="https://www.linkedin.com/in/radha-sangshetty" target="_blank" rel="noopener noreferrer">linkedin.com/in/radha-sangshetty ↗</a></p>
+            <p class="term-row"><span class="term-key">github</span><a class="term-val" href="https://github.com/radha86" target="_blank" rel="noopener noreferrer">github.com/radha86 ↗</a></p>
+            <p><span class="prompt">$</span> <span class="cursor" aria-hidden="true"></span></p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer wrap">
+    <span>Radha Sangshetty · Software Engineer · Bengaluru</span>
+    <a href="#ask">Back to the start ↑</a>
+  </footer>
+</body>
+</html>
